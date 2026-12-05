@@ -1,0 +1,17 @@
+{
+  "displayName": "Taste Skill",
+  "shortDescription": "Sites web soignés",
+  "longDescription": "tasteskill 2.5.1 de Leonxlnx/taste-skill : des sites d'entreprise au niveau de figma.com et x.ai, avec un texte clair dans une voix propre, une section par écran, de vraies photographies et de vraies interfaces produit, une entrée de héros et des moments travaillés, des effets de shader réservés aux pages tech et jeu, et un vérificateur dans un vrai navigateur qui impose les règles.",
+  "developerName": "leonxlnx",
+  "tryPrompts": [
+    "Crée un site d'entreprise sans motifs IA génériques",
+    "Refais cette page d'accueil avec de vraies images",
+    "Construis une page produit, une section par écran"
+  ],
+  "skillOverrides": {
+    "design-taste-frontend": {
+      "displayName": "Taste Skill",
+      "description": "Construire ou revoir des sites d'entreprise avec un contrôle final dans un vrai navigateur"
+    }
+  }
+}
