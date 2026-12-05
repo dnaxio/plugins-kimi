@@ -1,0 +1,55 @@
+{
+  "$schema": "https://statics.kimi.ai/catalog/schemas/kimi.plugin.schema.json",
+  "name": "eros",
+  "version": "1.0.0",
+  "description": "Eros: Taste Skill and Frontend Design in one Kimi Code plugin.",
+  "keywords": [
+    "skills",
+    "design",
+    "frontend",
+    "taste",
+    "ui",
+    "websites",
+    "art-direction",
+    "typography"
+  ],
+  "author": "dnaxio",
+  "homepage": "https://github.com/dnaxio/plugins-kimi",
+  "license": "MIT AND Apache-2.0",
+  "skills": [
+    "./taste-skill/skills/",
+    "./frontend-design/skills/"
+  ],
+  "skillInstructions": "Two design skills load from this plugin. Use design-taste-frontend to build, redesign, restyle, polish or review a company, product, shop, cafe, hotel, studio, SaaS, AI, developer-tool or game website; read its SKILL.md first and follow its real-browser finish gate (Node 22+ and Chrome, Edge or Chromium). Use frontend-design when the task is aesthetic direction, typography, layout and interface copy for a new UI or a restyle, when the result must not read as a templated default. Read the matching SKILL.md before acting.",
+  "interface": {
+    "displayName": "Eros",
+    "shortDescription": "Design skills",
+    "longDescription": "Two design skills in one plugin. Taste Skill builds professional company websites at the figma.com and x.ai level, with real photographs, real product UI and a real-browser finish gate. Frontend Design works like a studio art director: a visual identity specific to the brief, typography, layout and interface copy, planned and reviewed before any code.",
+    "developerName": "dnaxio",
+    "websiteURL": "https://github.com/dnaxio/plugins-kimi",
+    "iconUrl": "https://avatars.githubusercontent.com/u/219127460?s=512&v=4",
+    "category": "DEVELOPER",
+    "hostKind": "local",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Design a distinctive company website",
+      "Redesign this landing page with a real art direction",
+      "Build a product page with one section per screen"
+    ],
+    "brandColor": {
+      "light": "#0A0A0A",
+      "dark": "#F5F5F5"
+    },
+    "skillOverrides": {
+      "design-taste-frontend": {
+        "displayName": "Taste Skill",
+        "description": "Build or review company websites with a real-browser finish gate"
+      },
+      "frontend-design": {
+        "displayName": "Frontend Design",
+        "description": "Art direction, typography, layout and interface copy for a distinctive UI"
+      }
+    }
+  }
+}

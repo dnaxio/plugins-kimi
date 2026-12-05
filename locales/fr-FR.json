@@ -1,0 +1,21 @@
+{
+  "displayName": "Eros",
+  "shortDescription": "Skills de design",
+  "longDescription": "Deux skills de design dans un seul plugin. Taste Skill construit des sites d'entreprise au niveau de figma.com et x.ai, avec de vraies photographies, de vraies interfaces produit et un contrôle final dans un vrai navigateur. Frontend Design travaille comme un directeur artistique de studio : une identité visuelle propre au brief, la typographie, la mise en page et les textes d'interface, pensés et revus avant la moindre ligne de code.",
+  "developerName": "dnaxio",
+  "tryPrompts": [
+    "Crée un site d'entreprise à l'identité propre",
+    "Refais cette page avec une vraie direction artistique",
+    "Construis une page produit, une section par écran"
+  ],
+  "skillOverrides": {
+    "design-taste-frontend": {
+      "displayName": "Taste Skill",
+      "description": "Construire ou revoir des sites d'entreprise avec un contrôle final dans un vrai navigateur"
+    },
+    "frontend-design": {
+      "displayName": "Frontend Design",
+      "description": "Direction artistique, typographie, mise en page et textes d'interface"
+    }
+  }
+}
