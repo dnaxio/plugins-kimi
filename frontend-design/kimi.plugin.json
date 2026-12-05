@@ -1,0 +1,51 @@
+{
+  "$schema": "https://statics.kimi.ai/catalog/schemas/kimi.plugin.schema.json",
+  "name": "frontend-design",
+  "version": "1.0.0",
+  "description": "Distinctive frontend design guidance from Anthropic's skills: palette, typography and layout chosen for the brief, not templated defaults.",
+  "keywords": [
+    "skills",
+    "frontend",
+    "design",
+    "typography",
+    "palette",
+    "layout",
+    "ui",
+    "websites",
+    "html",
+    "css",
+    "react",
+    "tailwind"
+  ],
+  "author": "Anthropic (Kimi Code port)",
+  "homepage": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "skillInstructions": "Load the frontend-design skill before building any new interface, redesigning or restyling an existing one, or reviewing a design. Follow its process: ground the design in the subject matter, write a compact token plan (color, type, layout, principles), review that plan against the brief before coding, then critique the built page.",
+  "interface": {
+    "displayName": "Frontend Design",
+    "shortDescription": "Distinctive design",
+    "longDescription": "Anthropic's frontend-design skill, ported to Kimi Code: guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Choose palette, typography and layout for the specific brief, avoid the common tells of generated pages, work in two passes (plan, then review the plan against the brief), and critique your own work before shipping it.",
+    "developerName": "Anthropic",
+    "websiteURL": "https://github.com/anthropics/skills",
+    "iconUrl": "https://avatars.githubusercontent.com/u/76263028?s=512&v=4",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Design a page that doesn't look templated",
+      "Give this product a distinctive look",
+      "Review my page's typography and palette"
+    ],
+    "brandColor": {
+      "light": "#1A1A1A",
+      "dark": "#F5F2EC"
+    },
+    "skillOverrides": {
+      "frontend-design": {
+        "displayName": "Frontend Design",
+        "description": "Distinctive visual design for new or existing interfaces"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "displayName": "Frontend Design",
+  "shortDescription": "Design distinctif",
+  "longDescription": "Le skill frontend-design d'Anthropic, porté pour Kimi Code : une direction visuelle distinctive et intentionnelle pour toute nouvelle interface ou refonte. Palette, typographie et mise en page choisies pour le brief plutôt que les tics des pages générées ; un travail en deux passes (plan, puis revue du plan contre le brief) et une autocritique avant livraison.",
+  "developerName": "Anthropic",
+  "tryPrompts": [
+    "Crée une page qui ne ressemble pas à un modèle",
+    "Donne une direction visuelle propre à ce produit",
+    "Revois la typographie et la palette de ma page"
+  ],
+  "skillOverrides": {
+    "frontend-design": {
+      "displayName": "Frontend Design",
+      "description": "Un design visuel distinctif pour les interfaces nouvelles ou existantes"
+    }
+  }
+}
